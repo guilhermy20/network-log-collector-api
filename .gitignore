@@ -1,0 +1,12 @@
+# Dependências do Node (muito pesadas, não devem ir pro GitHub)
+node_modules/
+
+# Variáveis de ambiente (senhas, chaves, portas)
+.env
+
+# Banco de dados local (não queremos sobrescrever dados de produção)
+*.sqlite
+*.db
+
+# Pasta de uploads temporários
+src/uploads/
